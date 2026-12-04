@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { background: #0b0b0c; color: #fff; }
+
+@layer components {
+  .glass { background: rgba(22, 23, 26, 0.82); backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.09); border-radius: 16px; }
+  .label { @apply text-xs uppercase tracking-wider text-smoke; }
+  .input { @apply w-full rounded-lg border border-white/10 bg-black/40 px-3 py-2 text-sm text-white outline-none focus:border-white/40; }
+  .btn { @apply rounded-lg bg-white px-4 py-2 text-sm font-semibold text-black transition hover:bg-white/85 disabled:cursor-not-allowed disabled:opacity-40; }
+  .btn-ghost { @apply rounded-lg border border-white/15 px-3 py-1.5 text-sm text-white transition hover:border-white/40 disabled:cursor-not-allowed disabled:opacity-40; }
+  .btn-danger { @apply rounded-lg border border-cherry/60 px-3 py-1.5 text-sm text-cherry transition hover:bg-cherry/10 disabled:opacity-40; }
+  .mono { font-family: ui-monospace, "Cascadia Code", Consolas, monospace; }
+}
+
+table th, table td { padding-left: 0.5rem; padding-right: 0.5rem; }
